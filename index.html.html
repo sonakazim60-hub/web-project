@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Portfolio Page</title>
+    <style>
+        /* --- GLOBAL STYLES --- */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        /* --- NAVIGATION BAR (Top Links) --- */
+        .navbar {
+            background-color: #333;
+            overflow: hidden;
+            text-align: right;
+            padding: 10px 0;
+        }
+        .navbar a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+        .navbar a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+
+        /* --- CONTAINER & LAYOUT --- */
+        .container {
+            width: 850px;
+            margin: 50px auto;
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex; /* Enables the two-column layout */
+            min-height: 800px;
+        }
+
+        /* --- LEFT COLUMN (Bio, Skills, Picture) --- */
+        .left-column {
+            background-color: #e6e6fa; /* Light purple/lavender background */
+            width: 35%;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* Makes it circular */
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 5px solid white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            float: right; /* Addresses the right-align requirement */
+            margin-left: 15px;
+            margin-top: 10px;
+        }
+        .about-me, .skills {
+            text-align: left;
+            margin-top: 20px;
+        }
+        .left-column h2 {
+            color: #4a4a4a;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+        .skill-list {
+            list-style: none;
+            padding: 0;
+        }
+        .skill-list li {
+            padding: 5px 0;
+            color: #555;
+        }
+        .clear-float {
+             clear: both; /* Clears the right float of the image */
+        }
+
+        /* --- RIGHT COLUMN (Education, Experience) --- */
+        .right-column {
+            width: 65%;
+            padding: 30px;
+            background-color: #f9f9f9;
+        }
+        .name {
+            font-family: 'Times New Roman', serif;
+            font-size: 48px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        .title {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 15px;
+        }
+        .section-header {
+            color: #007bff;
+            font-size: 20px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+        .record {
+            margin-bottom: 15px;
+        }
+        .date {
+            font-weight: bold;
+            color: #555;
+        }
+        .institution, .role {
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+        .description {
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <a href="biodata.html">Personal Information</a> 
+        <a href="courses.html">Table</a>
+        <a href="form.html">Form</a>
+    </div>
+
+    <div class="container">
+        
+        <div class="left-column">
+            
+            <img src="IMG20250615193428.jpg" alt="Profile Picture" class="profile-pic">
+            
+            <div class="clear-float"></div>
+
+            <div class="contact-info">
+                <p>shehneelakazim@gmail.com</p>
+                <p>+92 355 5253417</p>
+            </div>
+            
+            <div class="about-me">
+                <h2>ABOUT ME</h2>
+                <p>
+                    I am currently pursuing a Bachelor of Science in Information Technology (BSIT), with a strong interest in exploring the ever-evolving world of technology. I am passionate about learning programming, system management, and emerging technologies. My goal is to use my skills to contribute to innovative IT solutions and make a positive impact in the tech industry. I believe in continuous learning, teamwork, and staying updated with the latest trends in the digital world.
+                </p>
+            </div>
+
+            <div class="skills">
+                <h2>SKILLS</h2>
+                <ul class="skill-list">
+                    <li>✔️ HTML & CSS</li>
+                    <li>✔️ JavaScript (Front-end Logic)</li>
+                    <li>✔️ Python (Back-end)</li>
+                    <li>✔️ Database Management (SQL)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="right-column">
+            <div class="name">
+                Shehneela kazim
+            </div>
+            <div class="title">
+                Student & Web Developer
+            </div>
+
+            <div class="section-header">EDUCATION</div>
+            
+            <div class="record">
+                <div class="date">2023-2027</div>
+                <div class="institution">Karakuram international university</div>
+                <div class="description">
+                    *Bachelor of Science in Computer Science*. Specialized in web development, data structures, algorithms, and database management systems.
+                </div>
+            </div>
+
+            <div class="record">
+                <div class="date">2020-2022</div>
+                <div class="institution">legends higher secodary college danyore</div>
+                <div class="description">
+                    Higher Secondary School Certificate (ICS). Focus on Mathematics, Physics, and Ccomputer, with a strong foundation in analytical skills.
+                </div>
+            </div>
+
+            <div class="record">
+                <div class="date">2018-2020</div>
+                <div class="institution">DJ Model High School</div>
+                <div class="description">
+                    Secondary School Certificate (Science). Achieved excellent grades in core subjects, laying the groundwork for a career in technology.
+                </div>
+            </div>
+
+            <div class="section-header">WORK EXPERIENCE</div>
+            
+            <div class="record">
+                <div class="date">2022-Present</div>
+                <div class="role">Frontend Developer Intern</div>
+                <div class="description">
+                    Developed and maintained user interfaces using HTML, CSS, and JavaScript. Focused on responsive design and cross-browser compatibility.
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
